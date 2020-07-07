@@ -193,7 +193,7 @@ From the above it can be inferred that there are 1499 samples in the 0.001 varia
 **Inference:**
 From the above it can be inferred that the accuracy in decision tree is best.
 
-Question 5:
+ ## **Question 5:**
 
 1.Make the necessary imports and load the data.
 2.Dropping the unncessary features
@@ -235,7 +235,8 @@ After handling the null values the values are mapped to 0,1,2.
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/55.png)
 12.Plotting all the features to see the variation.
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/56.png)
-** Inference:**
+**Inference:**
+
 From the graph we can infer that all the plots have variance. Hence all the above features are considered while building the model.
 
 13.Guassian analysis
