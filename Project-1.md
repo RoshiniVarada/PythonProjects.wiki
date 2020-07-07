@@ -1,3 +1,19 @@
+Introduction:
+To analyse how machine learning helps in predicting the occurrence of events. To understand the Concepts of regression,clustering,classification,NLTK features.
+
+Objective:
+To design the models and to calculate their efficiencies by calculating the scores and to perform the comparison of which model suits the best.
+
+Approaches/Methods
+1.The different models or approaches used are 
+  a.SMOTE library to balance the unbalanced dataset.
+  b.SVC,KNN,Naïve Bayes prediction scores and obtaining calculation reports
+ c. Silhouette_score calculation.
+ d.Plotting or visualising the graphs using pandas or seaborn.
+  e.Analysing the SVM models using linear and non linear kernels.
+  d.NLTK features like tokenization,vectorization,DecisiontreeClassifier, MLPClassifier
+
+
 ## Workflow:
 
 ### Question 1:
@@ -25,6 +41,11 @@
 *b) visualising the samples of data.*
 
 ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/5.png)
+
+Inference:
+Here the number of samples of 1 are negligible when compared to zero hence converting them with the help of SMOTE balancing technique.
+6.Here there are very few values for 1 class. Hence applying SMOTE oversampling technique.to visualize the samples.
+
  
 6.Here there are very few values for 1 class. Hence applying SMOTE oversampling technique.to visualize the samples.
  
@@ -42,6 +63,8 @@
 9.Calculating KNN accuracy
  
 ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/9.png)
+Inference:
+After balancing the dataset and training the same the accuracy can be improved.
 
 
 ### Question 2:
@@ -57,6 +80,10 @@
 ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/10.png)
  
 3.From the elbow method k value is identified as 5.
+Inference:
+From the elbow method k value is identified as 5.
+In case if the k value is taken as 3, the score is calculated as 0.4.As the K value changes to 5 the score increases which indicates that the model is near to the fit line.
+
 b. silhouette_score calculation
 ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/11.png)
  
@@ -83,6 +110,9 @@ Printing null values
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/18.png)
 5.Checking the top value in precipetype.
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/19.png)
+Inference:
+As the top value is rain and there are 95936 counts and only 517 nulls.The nulls will be replaced by rain. 
+
 6.Handling null values
  
 ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/20.png)
@@ -96,11 +126,17 @@ Printing null values
 10.Individual variations
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/24.png)
 ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/25.png)
- 
+ Inference:
+From the graph we can infer that loud cover is steady. Understanding the impact of loudcover with temperature.
+
 11.From the graphs plotted above we can see there is no impact of loud cover with temperature. So plotting loud cover.
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/26.png)
+Inference:
+From the graph we can infer that loud cover and temperature are steady and there is no change of loudcover with temperature. Hence dropping temperature.
+
 12.Dropping loudcover.
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/27.png)
+
 13.Temperature vs windspeed and Temperature vs Apparent temperature.
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/28.png)
 14.Building a linear model with all the features.
@@ -122,6 +158,8 @@ Calculating R2 score
 
 Calculating RMSE 
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/34.png)
+Inference:
+The model with r2 value between 0.3 and 0.5 then the model is weak. If it lies between 0.5 and 0.7 then it is moderate and if it is greater than 0.7 then it is strong model. That is, it fits the best. From the above we can observe an increase in the R2 value which indicates that when the correlated features are considered the value increased
 
 Question4:
 1.Do the necessary imports and load the dataset.
@@ -141,12 +179,17 @@ Question4:
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/41.png)
 8.Analysis of features
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/42.png)
+Inference:
+From the above it can be inferred that there are 1499 samples in the 0.001 variant data.
+
 9.Design tree classifier
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/43.png)
 10.Multinomial NB 
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/44.png)
 11. SVC model analysis 
 ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/45.png)
+Inference:
+From the above it can be inferred that the accuracy in decision tree is best.
 
 Question 5:
 
@@ -156,40 +199,86 @@ Question 5:
 3.Analysis of Gender vs age vs survival
  
 ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/47.png)
+Inference:
+The probability is highest when the age is between 18 and 30 years old in men where as in women it is between 14 to 40 years.And infants also have some high survival rate.
+
 4.Comparision of pclass vs survived
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/48.png)
+Inference:
+From this graph we can infer that pclass is contributing to the survival rate.
+
 5.Comparision of embarked vs survived.
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/49.png)
+
+Inference:
+From this graph we can infer that embarked also contributes to the survival where C has highest survival rate.
+
 6.Comparsion of Pclass,survived and gender
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/50.png)
 7.  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/51.png)
+
+Inference:
+From the graph we can infer that women at Q and S high chance of survival.Men have high probability on C than on Q and S.
+
 8.Removing null values.
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/52.png)
 9.Converting numeric to discrete
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/53.png)
+Inference:
+After handling the null values the values are mapped to 0,1,2.
+
 10.Correalted features and data types.
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/54.png)
 11.Converting the features to same unit
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/55.png)
 12.Plotting all the features to see the variation.
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/56.png)
- 
+ Inference:
+From the graph we can infer that all the plots have variance. Hence all the above features are considered while building the model.
+
 13.Guassian analysis
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/57.png)
 14.Classification report
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/58.png)
 15.SVC score and classification
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/59.png)
+Inference:
+Here we can observe that guassian distribution is to best than the svc.
+
 16.KNN analysis
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/60.png)
 17.Accuracy graph
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/61.png)
+
+Inference:
+From the above we can infer that at k=6 we can observe that there is maximum efficiency or score.Since the testing and the training data sets are almost close at k=6.
+
+
 18.KNN score and report
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/62.png)
 19.KNN score for n=7
  ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/63.png)
+Inference:
+From the above we can infer that at k=6 we can observe that there is maximum efficiency or score. Since the testing and the training data sets are almost close at k=6 or k=5.
+
+ ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/67.png)
+
 20.Linear SVM
 ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/64.png)
 21.Non linear SVM
 ![](https://github.com/RoshiniVarada/PythonProjects/blob/master/outputs/65.png)
+
+
+Inference:
+From the above we can infer that the accuracy of the linear kernel is greater than the non linear kernel.
+
+Datasets:
+1. https://drive.google.com/file/d/1nRtiEnFWXWVqlqBAn2nxy2i7BsrkTxeg/view?usp=sharing
+2. https://drive.google.com/file/d/1nlPh6Zx-_xb9j-eNSfoJdMJqF-_d1xUW/view?usp=sharing
+3. https://drive.google.com/file/d/1qmnoNF1BLJ6Kv8MJLRGczh0tCJHsh94Q/view?usp=sharing
+4. https://drive.google.com/file/d/1L30rLh4grwhgKiZZpdR8KPVAZrxl2OX9/view?usp=sharing
+5. https://drive.google.com/file/d/1vrJ117E6DYq9_3mBPnlAz56Qkr-sH9Az/view?usp=sharing
+
+Parameters:
+1.In the credit card dataset except the customerid 
 
